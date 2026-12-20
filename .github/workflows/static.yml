@@ -4,6 +4,7 @@ on:
   pull_request:
     paths: &paths
       - 'src/**'
+      - 'tests/PhpStanTraitHelper.php'
       - 'phpstan.neon'
       - 'composer.json'
       - '.github/workflows/static.yml'

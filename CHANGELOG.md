@@ -3,6 +3,7 @@
 ## 2.0.3 under development
 
 - Chg #51: Replace Psalm with PHPStan (@vjik)
+- Chg #51: Change `yiisoft/validator` constraint in `composer.json` to `^2.6.3` (@vjik)
 
 ## 2.0.2 December 16, 2025
 
