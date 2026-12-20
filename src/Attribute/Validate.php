@@ -16,8 +16,7 @@ use Yiisoft\Validator\RuleInterface;
 final class Validate implements ParameterAttributeInterface
 {
     /**
-     * @var RuleInterface[] $rules Validation rules.
-     * @psalm-var list<RuleInterface> $rules
+     * @var list<RuleInterface> Validation rules.
      */
     private array $rules;
 
@@ -30,8 +29,7 @@ final class Validate implements ParameterAttributeInterface
     }
 
     /**
-     * @return RuleInterface[] Validation rules.
-     * @psalm-return list<RuleInterface>
+     * @return list<RuleInterface> Validation rules.
      */
     public function getRules(): array
     {
