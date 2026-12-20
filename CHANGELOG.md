@@ -1,5 +1,9 @@
 # Yii Validating Hydrator Change Log
 
+## 2.1.1 under development
+
+- no changes in this release.
+
 ## 2.1.0 December 20, 2026
 
 - Chg #51: Replace Psalm with PHPStan (@vjik)
