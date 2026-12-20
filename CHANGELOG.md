@@ -4,6 +4,8 @@
 
 - Chg #51: Replace Psalm with PHPStan (@vjik)
 - Chg #51: Change `yiisoft/validator` constraint in `composer.json` to `^2.6.3` (@vjik)
+- Chg #51: Drop PHP 8.0 support (@vjik)
+- Enh #51: Add PHP 8.6 support (@vjik)
 
 ## 2.0.2 December 16, 2025
 
