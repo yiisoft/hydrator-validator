@@ -2,7 +2,7 @@
 
 ## 2.0.3 under development
 
-- no changes in this release.
+- Chg #51: Replace Psalm with PHPStan (@vjik)
 
 ## 2.0.2 December 16, 2025
 
