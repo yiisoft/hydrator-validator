@@ -1,6 +1,6 @@
 # Yii Validating Hydrator Change Log
 
-## 2.0.3 under development
+## 2.1.0 December 20, 2026
 
 - Chg #51: Replace Psalm with PHPStan (@vjik)
 - Chg #51: Change `yiisoft/validator` constraint in `composer.json` to `^2.6.3` (@vjik)
